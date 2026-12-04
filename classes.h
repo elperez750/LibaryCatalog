@@ -6,7 +6,13 @@
 #define LIBARYCATALOG_CLASSES_H
 #include <string>
 #pragma once
+enum class FileMode { Read, Write };
 
+/*
+ * Name: Elliott Perez
+ * Student ID: 49651530
+ * Honor Code: I pledge that this submission is solely my work, and that I have neither given, nor received help from anyone.
+ */
 
 
 class Book {
@@ -37,7 +43,7 @@ private:
     Node* head_;
     Node* tail_;
     std::size_t count_;
-
+    std::string savedFile;
 
     Node* split(Node* head);
     Node* merge(Node* head, Node* tail);
@@ -45,8 +51,10 @@ private:
 
 
 
+
 public:
     BookList();
+    std::size_t size() const;
     void incrementCount();
     void decrementCount();
     void addBook(Book& b);
@@ -56,6 +64,12 @@ public:
     void displayForward() const;
     void displayBackward() const;
     void sortByYear();
+    bool loadFromFile();
+    bool writeToFile();
+    std::string readFileName(const std::string& prompt, FileMode mode = FileMode::Read);
+
+
+
 
 };
 

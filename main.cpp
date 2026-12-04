@@ -5,23 +5,24 @@
 #include <string>
 #include "classes.h"
 #include "helperFunctions.h"
+/*
+ * Name: Elliott Perez
+ * Student ID: 49651530
+ * Honor Code: I pledge that this submission is solely my work, and that I have neither given, nor received help from anyone.
+ */
 
-// TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or click the <icon src="AllIcons.Actions.Execute"/> icon in
-// the gutter.
+
 int main() {
-
     BookList bl;
-    Book b{1001, "The hobbit", "Elliott Perez", 2001};
-    Book c{1002, "Directive B", "Elliott Perez", 2002};
 
-    bl.addBook(b);
-    bl.addBook(c);
+    std::cout << bl.size() << std::endl;
+
     std::string bookName;
     bool logged_in = true;
     while (logged_in) {
         std::cout << "\n"  << "Libary Catalog" << std::endl;
         std::cout << "--------------" << std::endl;
-        std::cout << "1. Load file" << std::endl;
+        std::cout << "1. Load a file" << std::endl;
         std::cout << "2. Add Book" << std::endl;
         std::cout << "3. Remove Book" << std::endl;
         std::cout << "4. Search for a Book" << std::endl;
@@ -45,6 +46,7 @@ int main() {
 
             // Load File
             case 1: {
+                bl.loadFromFile();
                 break;
             }
             // Add book
@@ -54,7 +56,7 @@ int main() {
                 std::string author;
                 int year;
 
-                id = readIntInRange("Please enter the id of the book: ", 0,  std::numeric_limits<int>::max());
+                id = readIntInRange("Please enter the id of the book: ", 1,  std::numeric_limits<int>::max());
                 if (bl.hasID(id)) {
                     std::cout << "Book already exists." << std::endl;
                     break;
@@ -107,6 +109,11 @@ int main() {
             case 7: {
                 bl.sortByYear();
                 bl.displayForward();
+                break;
+            }
+            case 8: {
+                bl.writeToFile();
+                logged_in = false;
                 break;
             }
 

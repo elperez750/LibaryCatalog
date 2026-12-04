@@ -1,0 +1,20 @@
+1001|The Hobbit|J.R.R. Tolkien|1937
+1011|Foundation|Isaac Asimov|1951
+1008|The Fellowship of the Ring|J.R.R. Tolkien|1954
+1002|Dune|Frank Herbert|1965
+1004|A Wizard of Earthsea|Ursula K. Le Guin|1968
+1010|The Left Hand of Darkness|Ursula K. Le Guin|1969
+1019|The Colour of Magic|Terry Pratchett|1983
+1005|The Black Company|Glen Cook|1984
+1009|Neuromancer|William Gibson|1984
+1020|Ender's Game|Orson Scott Card|1985
+1014|The Dragonbone Chair|Tad Williams|1988
+1003|The Eye of the World|Robert Jordan|1990
+1018|Good Omens|Terry Pratchett & Neil Gaiman|1990
+1013|Assassin's Apprentice|Robin Hobb|1995
+1006|Gardens of the Moon|Steven Erikson|1999
+1015|Elantris|Brandon Sanderson|2005
+1012|The Blade Itself|Joe Abercrombie|2006
+1007|The Name of the Wind|Patrick Rothfuss|2007
+1016|The Way of Kings|Brandon Sanderson|2010
+1017|Piranesi|Susanna Clarke|2020

@@ -1,0 +1,9 @@
+2001|Valid One|Author A|2001
+2002|Missing Year Field|Author B
+abc|Non Numeric ID|Author C|2003
+2004|Non Numeric Year|Author D|20x4
+
+2005|Too|Many|Fields|2005
+2006||Empty Title|2006
+2001|Duplicate ID|Author E|2007
+2008|Valid Two|Author F|1999
